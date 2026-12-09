@@ -61,10 +61,3 @@
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="420" alt="GIF laptop 3D hiển thị mã nguồn và các cửa sổ lập trình">
 
 </div>
-
-<details>
-<summary>Visual credits</summary>
-
-[Animated icons](https://github.com/qkrdmstlr3/techstack-generator) · [Skill Icons](https://github.com/tandpfun/skill-icons) · [Shields.io](https://shields.io) · [Laptop GIF](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub#work-culture-hd-visuals).
-
-</details>
