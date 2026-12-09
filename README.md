@@ -20,26 +20,17 @@
 
 <br>
 
-<table>
-<tr>
-<td width="56%" valign="middle">
+<div align="center">
 
 <h2>👾 Hello world, mình là Chill.</h2>
-<p>Mình thích biến những ý tưởng nhỏ thành công cụ hữu ích — từ những dòng script tự động hóa đến API và trải nghiệm web.</p>
-<p>🐍 <b>Python</b> để tự động hóa và xử lý dữ liệu.<br>
-🟢 <b>Node.js</b> để kết nối ý tưởng bằng API.<br>
-🐹 <b>Go</b> để khám phá concurrency và công cụ mạng.<br>
-⚡ <b>JavaScript</b> để làm web sống động hơn.</p>
-<p><b>Không ngừng học. Không ngừng tạo ra.</b></p>
+<p>Mình thích biến những ý tưởng nhỏ thành công cụ hữu ích —<br>từ những dòng script tự động hóa đến API và trải nghiệm web.</p>
 
-</td>
-<td width="44%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/Right_Side.gif" width="310" alt="GIF lập trình viên làm việc trong không gian công nghệ">
+<img src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/Right_Side.gif" width="380" alt="GIF lập trình viên làm việc trong không gian công nghệ">
 <br>
 <sub>⌨️ somewhere between an idea and a commit</sub>
-</td>
-</tr>
-</table>
+<p><b>Không ngừng học. Không ngừng tạo ra.</b></p>
+
+</div>
 
 <br>
 
