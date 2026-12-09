@@ -11,6 +11,16 @@
 </tr>
 </table>
 
+## FRAMEWORKS & UI
+
+<table>
+<tr>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/react-icon.svg" width="64" height="64" alt="React animated icon"><br><b>React</b></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="64" height="64" alt="Vue.js"><br><b>Vue.js</b></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="64" height="64" alt="Bootstrap"><br><b>Bootstrap</b></td>
+</tr>
+</table>
+
 ## SKILLS
 
 <img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=for-the-badge" alt="Automation">
@@ -25,6 +35,13 @@
 <img src="https://img.shields.io/badge/UI%2FUX_DESIGN-C026D3?style=for-the-badge" alt="UI/UX design">
 <img src="https://img.shields.io/badge/DEVOPS-16A34A?style=for-the-badge" alt="DevOps">
 
+
+<br>
+<img src="https://img.shields.io/badge/API_TESTING-EA580C?style=for-the-badge" alt="API testing">
+<img src="https://img.shields.io/badge/LLM_TRAINING-7C3AED?style=for-the-badge" alt="LLM training">
+<br>
+<img src="https://img.shields.io/badge/AI_AGENTS-2563EB?style=for-the-badge" alt="AI agents">
+<img src="https://img.shields.io/badge/CHATBOTS-0D9488?style=for-the-badge" alt="Chatbots">
 
 ## TOOLBOX
 
