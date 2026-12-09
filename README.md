@@ -23,19 +23,22 @@
 
 ## TOOLBOX
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&theme=dark&perline=5" width="250" alt="Git, GitHub, VS Code, Linux và Bash">
-&nbsp;
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/docker-icon.svg" width="68" height="68" alt="Docker animated icon">
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub">
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code">
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux">
+<img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash">
+<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/docker-icon.svg" width="48" height="48" alt="Docker animated icon">
 
 <br><br>
 
-<img src="https://media.giphy.com/media/3oEjI5Iun6kNs0Xagg/giphy.gif" width="260" alt="GIF hoạt hình 3D laptop pastel với mèo cute">
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="420" alt="GIF laptop 3D hiển thị mã nguồn và các cửa sổ lập trình">
 
 </div>
 
 <details>
 <summary>Visual credits</summary>
 
-[Animated icons](https://github.com/qkrdmstlr3/techstack-generator) · [Skill Icons](https://github.com/tandpfun/skill-icons) · [Shields.io](https://shields.io) · [3D GIF: cecy meade / GIPHY](https://giphy.com/gifs/work-morning-monday-3oEjI5Iun6kNs0Xagg).
+[Animated icons](https://github.com/qkrdmstlr3/techstack-generator) · [Skill Icons](https://github.com/tandpfun/skill-icons) · [Shields.io](https://shields.io) · [Laptop GIF](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub#work-culture-hd-visuals).
 
 </details>
