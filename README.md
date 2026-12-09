@@ -20,6 +20,11 @@
 <img src="https://img.shields.io/badge/DATA_PROCESSING-DB2777?style=for-the-badge" alt="Data processing">
 <img src="https://img.shields.io/badge/NETWORKING-2563EB?style=for-the-badge" alt="Networking">
 <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-EA580C?style=for-the-badge" alt="Web development">
+<br>
+<img src="https://img.shields.io/badge/APP_DEVELOPMENT-0284C7?style=for-the-badge" alt="App development">
+<img src="https://img.shields.io/badge/UI%2FUX_DESIGN-C026D3?style=for-the-badge" alt="UI/UX design">
+<img src="https://img.shields.io/badge/DEVOPS-16A34A?style=for-the-badge" alt="DevOps">
+
 
 ## TOOLBOX
 
