@@ -7,11 +7,13 @@
 <td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/python-icon.svg" width="64" height="64" alt="Python animated icon"><br><b>Python</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="64" height="64" alt="Node.js"><br><b>Node.js</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="64" height="64" alt="Golang"><br><b>Golang</b></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/js-icon.svg" width="64" height="64" alt="JavaScript animated 3D block icon"><br><b>JavaScript</b></td>
 </tr>
 <tr>
-<td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/js-icon.svg" width="64" height="64" alt="JavaScript animated 3D block icon"><br><b>JavaScript</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=swift&theme=dark" width="64" height="64" alt="Swift for iOS"><br><b>Swift</b><br><sub>iOS</sub></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="64" height="64" alt="Kotlin for Android"><br><b>Kotlin</b><br><sub>Android</sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="64" height="64" alt="FastAPI"><br><b>FastAPI</b></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="64" height="64" alt="Flask"><br><b>Flask</b></td>
 </tr>
 </table>
 
@@ -22,15 +24,6 @@
 <td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/react-icon.svg" width="64" height="64" alt="React animated icon"><br><b>React</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="64" height="64" alt="Vue.js"><br><b>Vue.js</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="64" height="64" alt="Bootstrap"><br><b>Bootstrap</b></td>
-</tr>
-</table>
-
-### Back-end
-
-<table>
-<tr>
-<td align="center" width="120"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="64" height="64" alt="FastAPI"><br><b>FastAPI</b></td>
-<td align="center" width="120"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="64" height="64" alt="Flask"><br><b>Flask</b></td>
 </tr>
 </table>
 
@@ -72,10 +65,8 @@
 <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux">
 <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash">
 <img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/docker-icon.svg" width="48" height="48" alt="Docker animated icon">
-
-<br><br>
-<img src="https://img.shields.io/badge/FRIDA-DC2626?style=for-the-badge" alt="Frida">
-<img src="https://img.shields.io/badge/REQABLE-0284C7?style=for-the-badge" alt="Reqable">
+<a href="https://frida.re/"><img src="https://avatars.githubusercontent.com/u/4073090?v=4" width="48" height="48" alt="Frida" title="Frida"></a>
+<a href="https://reqable.com/"><img src="https://reqable.com/img/logo.svg" width="48" height="48" alt="Reqable" title="Reqable"></a>
 
 
 <br><br>
