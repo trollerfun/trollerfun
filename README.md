@@ -7,7 +7,11 @@
 <td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/python-icon.svg" width="64" height="64" alt="Python animated icon"><br><b>Python</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="64" height="64" alt="Node.js"><br><b>Node.js</b></td>
 <td align="center" width="120"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="64" height="64" alt="Golang"><br><b>Golang</b></td>
+</tr>
+<tr>
 <td align="center" width="120"><img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/js-icon.svg" width="64" height="64" alt="JavaScript animated 3D block icon"><br><b>JavaScript</b></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=swift&theme=dark" width="64" height="64" alt="Swift for iOS"><br><b>Swift</b><br><sub>iOS</sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="64" height="64" alt="Kotlin for Android"><br><b>Kotlin</b><br><sub>Android</sub></td>
 </tr>
 </table>
 
