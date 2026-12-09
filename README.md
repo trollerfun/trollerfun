@@ -58,6 +58,6 @@
 
 <br><br>
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYW5zNTI2eW9lbHVhbmJ3ZjRtajVjcTJwdXh0emJrYmJlcHVldGIwaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aD199gDKPiM0haJ5ez/giphy.gif" width="420" alt="GIF animation">
+<img src="https://media.giphy.com/media/aD199gDKPiM0haJ5ez/200.gif" width="260" alt="GIF animation">
 
 </div>
