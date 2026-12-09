@@ -1,162 +1,146 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:4C1D95,35:DB2777,70:7C3AED,100:22D3EE&height=240&section=header&text=CHILL.EXE&fontSize=82&fontColor=FFFFFF&animation=twinkling&fontAlignY=43&desc=IDEAS%20IN%20MOTION%20%20%2F%20%20CODE%20WITH%20PERSONALITY&descAlignY=66&descSize=16&stroke=F9A8D4&strokeWidth=1" alt="CHILL.EXE — banner dạng trụ với gradient tím, hồng và cyan">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=F3EFE3&height=190&text=The%20Chill%20Chronicle&fontSize=58&fontColor=22201C&fontFamily=Georgia&fontAlignY=48&desc=A%20DEVELOPER%27S%20JOURNAL%20%20%7C%20%20CODE%2C%20TOOLS%20AND%20CURIOSITY&descSize=12&descAlignY=74" alt="The Chill Chronicle — tên báo chữ serif, mực đen trên nền giấy ngà">
 
-<br>
-
-<a href="https://github.com/devchill119"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=1100&color=F472B6&center=true&vCenter=true&width=680&height=55&lines=Hello+world%2C+I%27m+Chill.;Python+%C2%B7+Node.js+%C2%B7+Go+%C2%B7+JavaScript;A+little+curiosity.+A+lot+of+code." alt="Chữ động giới thiệu Chill, Python, Node.js, Go và JavaScript"></a>
-
-<a href="https://github.com/devchill119"><img src="https://img.shields.io/badge/%40devchill119-24103F?style=for-the-badge&logo=github&logoColor=F0ABFC" alt="GitHub @devchill119"></a>
-<img src="https://img.shields.io/badge/CREATIVE_MINDSET-DB2777?style=for-the-badge&logo=sparkfun&logoColor=white" alt="Creative mindset">
-<img src="https://img.shields.io/badge/ALWAYS_BUILDING-0891B2?style=for-the-badge&logo=buffer&logoColor=white" alt="Always building">
-
-<br><br>
-
-### 🪐 A small universe of code & curiosity.
-
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/python-icon.svg" width="82" height="82" alt="Python — icon chuyển động">
-&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/js-icon.svg" width="82" height="82" alt="JavaScript — icon dạng khối chuyển động">
-&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/docker-icon.svg" width="82" height="82" alt="Docker — icon chuyển động">
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="82" height="82" alt="GitHub — icon sáng trên nền tối">
+**ẤN BẢN CÁ NHÂN** &nbsp; · &nbsp; **@devchill119** &nbsp; · &nbsp; **GHI CHÉP VỀ LẬP TRÌNH**
 
 </div>
 
-<br>
+---
 
 <div align="center">
 
-## 🐾 HELLO FROM MY LITTLE DEV WORLD
+<sub>CHÂN DUNG NGƯỜI VIẾT CODE</sub>
 
-Mình là **Chill**. Mình thích biến những ý tưởng nhỏ thành công cụ hữu ích —<br>
-từ script tự động hóa, xử lý dữ liệu đến backend API và trải nghiệm web.
+# Từ một ý tưởng nhỏ,<br>đến những dòng code hữu ích.
 
-<br>
+*Tò mò là khởi đầu. Kiên nhẫn là cách đi tiếp.*
 
-<a href="https://giphy.com/gifs/work-morning-monday-3oEjI5Iun6kNs0Xagg"><img src="https://media.giphy.com/media/3oEjI5Iun6kNs0Xagg/giphy.gif" width="410" alt="GIF hoạt hình 3D laptop hồng pastel với mèo cute, tác giả cecy meade"></a>
-
-<br>
-
-<img src="https://img.shields.io/badge/COZY_CAT_ENERGY-FFF0F6?style=plastic&logo=github&logoColor=DB2777" alt="Cozy cat energy">
-<img src="https://img.shields.io/badge/CURIOUS_DEVELOPER-ECFEFF?style=plastic&logo=gnubash&logoColor=0891B2" alt="Curious developer">
-
-**Không ngừng học. Không ngừng tạo ra.**
+**Chill** &nbsp; — &nbsp; Python · Node.js · Golang · JavaScript
 
 </div>
 
-<br>
-
-<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,40:A855F7,100:F472B6&height=5" alt="Dải phân cách gradient cyan, tím và hồng">
-
-<div align="center">
-
-## 🧬 THE CORE STACK
-
-*Four technologies. Endless possibilities to explore.*
-
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/NODE.JS-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/GOLANG-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-
-</div>
-
-<br>
+---
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/python-icon.svg" width="78" height="78" alt="Python animated icon">
-<h3>🐍 AUTOMATION LAB</h3>
-<p>Biến thao tác lặp lại thành script gọn gàng.</p>
-<p><code>Python</code> <code>CLI</code><br><code>CSV / JSON</code> <code>Scripting</code></p>
+<td width="62%" valign="top">
+<h2>Thư gửi người ghé thăm</h2>
+<p><b>Xin chào, mình là Chill.</b> Mình thích khám phá công nghệ và biến những công việc nhỏ thành cơ hội để xây dựng một thứ hữu ích.</p>
+<p>Có khi đó là một script giúp bớt thao tác lặp lại. Có khi là một API rõ ràng, một công cụ chạy trong terminal hay một tương tác nhỏ trên trang web.</p>
+<p>Đây là trang giới thiệu những công nghệ mình quan tâm và cách mình muốn tiếp tục học, viết code, rồi cải tiến từng chút một.</p>
 </td>
-<td width="50%" align="center" valign="top">
-<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="78" height="78" alt="Node.js">
-<h3>🟢 BACKEND SPACE</h3>
-<p>Kết nối dữ liệu, dịch vụ và những ý tưởng.</p>
-<p><code>Node.js</code> <code>HTTP</code><br><code>REST API</code> <code>JSON</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<img src="https://skillicons.dev/icons?i=go&theme=dark" width="78" height="78" alt="Golang">
-<h3>🐹 CONCURRENT WORLD</h3>
-<p>Khám phá concurrency và các công cụ mạng.</p>
-<p><code>Golang</code> <code>Goroutines</code><br><code>Networking</code> <code>CLI</code></p>
-</td>
-<td width="50%" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/js-icon.svg" width="78" height="78" alt="JavaScript animated block icon">
-<h3>⚡ WEB PLAYGROUND</h3>
-<p>Thêm tương tác và cá tính cho trải nghiệm web.</p>
-<p><code>JavaScript</code> <code>DOM</code><br><code>ES Modules</code> <code>Web APIs</code></p>
+<td width="38%" valign="top">
+<h3>Trong số này</h3>
+<p><b>Ngôn ngữ & công nghệ</b><br>Python, Node.js, Go và JavaScript.</p>
+<hr>
+<p><b>Bàn làm việc</b><br>Git, GitHub, VS Code, Docker, Linux và terminal.</p>
+<hr>
+<p><b>Ghi chú bên lề</b><br>Hiểu bài toán.<br>Viết cho dễ đọc.<br>Kiểm tra rồi cải tiến.</p>
 </td>
 </tr>
 </table>
 
 <br>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=F3EFE3&height=55&text=THE%20TECHNOLOGY%20DESK&fontSize=24&fontColor=22201C&fontFamily=Georgia&fontAlignY=63" alt="The Technology Desk — chuyên trang công nghệ">
+
 <div align="center">
 
-## 🛸 TOOLS IN MY ORBIT
+*Bốn công nghệ, những cách khác nhau để giải một bài toán.*
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,bash&theme=dark&perline=6" alt="Git, GitHub, VS Code, Docker, Linux và Bash">
-
-<br><br>
-
-<img src="https://img.shields.io/badge/GIT-F05032?style=plastic&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GITHUB-24243B?style=plastic&logo=github&logoColor=F0ABFC" alt="GitHub">
-<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=plastic" alt="VS Code">
-<img src="https://img.shields.io/badge/DOCKER-2496ED?style=plastic&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/LINUX-FCC624?style=plastic&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/TERMINAL-24103F?style=plastic&logo=gnubash&logoColor=22D3EE" alt="Terminal">
+<img src="https://img.shields.io/badge/PYTHON-292524?style=flat-square&logo=python&logoColor=F3EFE3" alt="Python">
+<img src="https://img.shields.io/badge/NODE.JS-292524?style=flat-square&logo=node.js&logoColor=F3EFE3" alt="Node.js">
+<img src="https://img.shields.io/badge/GOLANG-292524?style=flat-square&logo=go&logoColor=F3EFE3" alt="Golang">
+<img src="https://img.shields.io/badge/JAVASCRIPT-292524?style=flat-square&logo=javascript&logoColor=F3EFE3" alt="JavaScript">
 
 </div>
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<sub>TỰ ĐỘNG HÓA & DỮ LIỆU</sub>
+<h2>Python</h2>
+<p>Một công cụ linh hoạt cho những việc lặp lại: viết script, xử lý CSV, đọc JSON và tạo tiện ích dòng lệnh.</p>
+<p><code>Automation</code> · <code>CLI</code> · <code>Scripting</code></p>
+</td>
+<td width="50%" valign="top">
+<sub>BACKEND & KẾT NỐI</sub>
+<h2>Node.js</h2>
+<p>Khám phá cách dữ liệu đi qua các dịch vụ: HTTP, REST API và những công cụ chạy trên nền JavaScript.</p>
+<p><code>HTTP</code> · <code>REST API</code> · <code>JSON</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>ĐỒNG THỜI & CÔNG CỤ MẠNG</sub>
+<h2>Golang</h2>
+<p>Tìm hiểu cách nhiều tác vụ cùng tiến về phía trước qua goroutine, HTTP services và công cụ terminal.</p>
+<p><code>Concurrency</code> · <code>Networking</code> · <code>CLI</code></p>
+</td>
+<td width="50%" valign="top">
+<sub>TRÌNH DUYỆT & TƯƠNG TÁC</sub>
+<h2>JavaScript</h2>
+<p>Thêm hành vi cho giao diện web: thao tác với DOM, tổ chức mã bằng ES Modules và sử dụng Web APIs.</p>
+<p><code>DOM</code> · <code>ES Modules</code> · <code>Web APIs</code></p>
+</td>
+</tr>
+</table>
+
 <br>
 
-<img width="100%" height="5" src="https://capsule-render.vercel.app/api?type=rect&color=0:F472B6,50:A855F7,100:22D3EE&height=5" alt="Dải phân cách gradient hồng, tím và cyan">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=F3EFE3&height=55&text=NOTES%20FROM%20THE%20WORKBENCH&fontSize=24&fontColor=22201C&fontFamily=Georgia&fontAlignY=63" alt="Notes from the Workbench — ghi chép từ bàn làm việc">
 
-## 💻 CHILL.CONFIG.JS
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Bộ công cụ</h3>
+<p><b>Quản lý mã nguồn</b><br>Git · GitHub</p>
+<p><b>Soạn thảo & môi trường</b><br>VS Code · Linux · Bash</p>
+<p><b>Đóng gói & giao tiếp</b><br>Docker · HTTP / REST · JSON</p>
+</td>
+<td width="50%" valign="top">
+<h3>Một cách làm việc</h3>
+<p><b>Hiểu</b> điều cần giải quyết trước khi chọn công nghệ.</p>
+<p><b>Viết</b> những phần nhỏ, dễ đọc và dễ thay đổi.</p>
+<p><b>Kiểm tra</b> các tình huống quan trọng, rồi tiếp tục cải tiến.</p>
+</td>
+</tr>
+</table>
 
-```javascript
-const chill = {
-  handle: "@devchill119",
-  languages: ["Python", "JavaScript", "Go"],
-  runtime: "Node.js",
-  interests: ["Automation", "Backend APIs", "Developer Tools", "Web"],
-  workflow: ["Understand", "Build", "Test", "Improve"],
-  companion: "A cute cat 🐾",
-  fuel: "Curiosity",
-};
+<br>
 
-// Small ideas. Useful tools. A little everyday magic.
-learn();
-build();
-repeat();
-```
+> **“Không ngừng học. Không ngừng tạo ra.”**<br>
+> Một lời nhắc nhỏ trên bàn làm việc của Chill.
+
+---
+
+<details>
+<summary><b>Mẩu tin bên lề: mèo của tòa soạn</b></summary>
+
+<div align="center">
+<br>
+<img src="https://media.giphy.com/media/IaBSXUS9SIde8/giphy.gif" width="240" alt="GIF mèo Pusheen cute trong góc thư giãn">
+<p><i>Một chút nghỉ ngơi giữa hai lần commit.</i></p>
+</div>
+
+</details>
 
 <br>
 
 <div align="center">
 
-### ✨ Dream in ideas. Think in code. Build with Chill.
+**HẾT TRANG, CHƯA HẾT TÒ MÒ.**
 
-<a href="https://github.com/devchill119"><img src="https://img.shields.io/badge/STEP_INTO_MY_DEV_UNIVERSE-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="Khám phá GitHub của Chill"></a>
+[Ghé bàn làm việc của Chill trên GitHub](https://github.com/devchill119)
 
-<br><br>
-
-<sub>Made with curiosity, cat energy & a little neon magic · <b>@devchill119</b></sub>
+<sub>Biên soạn bởi <b>@devchill119</b> · Code, công cụ và những điều đang học.</sub>
 
 </div>
 
 <details>
-<summary>🎨 Visual credits</summary>
+<summary>Nguồn hình ảnh & trình bày</summary>
 
-Banner: [Capsule Render](https://github.com/kyechan99/capsule-render) · Typing: [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) · Animated icons: [TechStack Generator](https://github.com/qkrdmstlr3/techstack-generator) · Icons: [Skill Icons](https://github.com/tandpfun/skill-icons) · 3D cat/laptop GIF: [cecy meade / GIPHY](https://giphy.com/gifs/work-morning-monday-3oEjI5Iun6kNs0Xagg) · Badges: [Shields.io](https://shields.io).
+Tiêu đề serif: [Capsule Render](https://github.com/kyechan99/capsule-render) · Nhãn công nghệ: [Shields.io](https://shields.io) · GIF mèo: [Pusheen / GIPHY](https://giphy.com/gifs/cat-kawaii-kitty-IaBSXUS9SIde8).
 
 </details>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,45:9333EA,100:EC4899&height=110&section=footer" alt="Sóng gradient cyan, tím và hồng">
