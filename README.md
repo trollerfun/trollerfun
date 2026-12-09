@@ -58,6 +58,6 @@
 
 <br><br>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="420" alt="GIF laptop 3D hiển thị mã nguồn và các cửa sổ lập trình">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYW5zNTI2eW9lbHVhbmJ3ZjRtajVjcTJwdXh0emJrYmJlcHVldGIwaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aD199gDKPiM0haJ5ez/giphy.gif" width="420" alt="GIF animation">
 
 </div>
