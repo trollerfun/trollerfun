@@ -25,7 +25,7 @@
 <h2>👾 Hello world, mình là Chill.</h2>
 <p>Mình thích biến những ý tưởng nhỏ thành công cụ hữu ích —<br>từ những dòng script tự động hóa đến API và trải nghiệm web.</p>
 
-<img src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/Right_Side.gif" width="380" alt="GIF lập trình viên làm việc trong không gian công nghệ">
+<img src="https://media.giphy.com/media/IaBSXUS9SIde8/giphy.gif" width="380" alt="GIF mèo Pusheen cute">
 <br>
 <sub>⌨️ somewhere between an idea and a commit</sub>
 <p><b>Không ngừng học. Không ngừng tạo ra.</b></p>
@@ -140,7 +140,7 @@ while (curious) {
 <details>
 <summary>🎨 Visual credits</summary>
 
-Animated header: [Capsule Render](https://github.com/kyechan99/capsule-render) · Typing animation: [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) · Icons: [Skill Icons](https://github.com/tandpfun/skill-icons) · Coding GIF: [7oSkaaa](https://github.com/7oSkaaa/7oSkaaa) · Badges: [Shields.io](https://shields.io).
+Animated header: [Capsule Render](https://github.com/kyechan99/capsule-render) · Typing animation: [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) · Icons: [Skill Icons](https://github.com/tandpfun/skill-icons) · Cat GIF: [Pusheen / GIPHY](https://giphy.com/gifs/cat-kawaii-kitty-IaBSXUS9SIde8) · Badges: [Shields.io](https://shields.io).
 
 </details>
 
