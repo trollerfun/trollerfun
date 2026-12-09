@@ -25,6 +25,22 @@
 </tr>
 </table>
 
+### Back-end
+
+<table>
+<tr>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="64" height="64" alt="FastAPI"><br><b>FastAPI</b></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="64" height="64" alt="Flask"><br><b>Flask</b></td>
+</tr>
+</table>
+
+### Databases
+
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+
 ## SKILLS
 
 <img src="https://img.shields.io/badge/AUTOMATION-7C3AED?style=for-the-badge" alt="Automation">
@@ -46,6 +62,7 @@
 <br>
 <img src="https://img.shields.io/badge/AI_AGENTS-2563EB?style=for-the-badge" alt="AI agents">
 <img src="https://img.shields.io/badge/CHATBOTS-0D9488?style=for-the-badge" alt="Chatbots">
+<img src="https://img.shields.io/badge/SSL_PINNING-334155?style=for-the-badge" alt="SSL Pinning">
 
 ## TOOLBOX
 
@@ -55,6 +72,11 @@
 <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux">
 <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash">
 <img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/docker-icon.svg" width="48" height="48" alt="Docker animated icon">
+
+<br><br>
+<img src="https://img.shields.io/badge/FRIDA-DC2626?style=for-the-badge" alt="Frida">
+<img src="https://img.shields.io/badge/REQABLE-0284C7?style=for-the-badge" alt="Reqable">
+
 
 <br><br>
 
