@@ -1,165 +1,158 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:003DA6,45:2588FF,100:0054E3&height=125&text=Chill%20XP&fontSize=56&fontColor=FFFFFF&fontFamily=Tahoma&fontAlignY=48&desc=Developer%20Profile%20-%20Personal%20Edition&descSize=16&descAlignY=78" alt="Chill XP — tiêu đề xanh dương kiểu Windows XP Luna">
+<samp>PROJECT: CHILL_DEV &nbsp; / &nbsp; WORKSPACE: EDIT</samp>
 
-<img width="100%" src="https://raw.githubusercontent.com/kyryl-bogach/omarchy-luna-xp-theme/main/assets/wallpapers/01-bliss.webp" alt="Bliss — đồi cỏ xanh và bầu trời xanh, ảnh nền Windows XP">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=141619&height=210&text=CHILL%20%2F%20THE%20DEV%20CUT&fontSize=48&fontColor=F3F3F1&fontFamily=monospace&fontAlignY=46&desc=IDEAS%20IN.%20%20CODE%20OUT.&descSize=17&descAlignY=70" alt="CHILL / THE DEV CUT — tiêu đề phong cách giao diện dựng phim nền tối">
+
+<a href="#program-monitor"><img src="https://img.shields.io/badge/EDIT-EA8D42?style=for-the-badge&logoColor=141619" alt="Edit — giới thiệu"></a>
+<a href="#skill-timeline"><img src="https://img.shields.io/badge/TIMELINE-272B31?style=for-the-badge" alt="Timeline — kỹ năng"></a>
+<a href="#media-bin"><img src="https://img.shields.io/badge/MEDIA_BIN-272B31?style=for-the-badge" alt="Media bin — công cụ"></a>
+<a href="https://github.com/devchill119"><img src="https://img.shields.io/badge/OPEN_GITHUB-272B31?style=for-the-badge&logo=github&logoColor=F3F3F1" alt="Mở GitHub của Chill"></a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1400&color=EA8D42&center=true&vCenter=true&width=700&height=42&lines=Every+idea+starts+with+a+first+cut.;Python+%2F+Node.js+%2F+Golang+%2F+JavaScript;Keep+learning.+Keep+building.+Keep+refining." alt="Chữ chuyển động: Every idea starts with a first cut — Python, Node.js, Golang, JavaScript">
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><a href="#my-computer"><img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/My%20Computer.png" width="48" height="48" alt="My Computer"><br><b>My Computer</b></a></td>
-<td width="25%" align="center"><a href="#my-skills"><img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/My%20Documents.png" width="48" height="48" alt="My Documents"><br><b>My Skills</b></a></td>
-<td width="25%" align="center"><a href="#command-prompt"><img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/Command%20Prompt.png" width="48" height="48" alt="Command Prompt"><br><b>Terminal</b></a></td>
-<td width="25%" align="center"><a href="#my-pictures"><img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/New%20Folder.png" width="48" height="48" alt="Thư mục Windows XP"><br><b>My Pictures</b></a></td>
-</tr>
-</table>
+---
 
-<a href="#start-menu"><img src="https://img.shields.io/badge/start-2D9B31?style=for-the-badge" alt="Start menu"></a>
-<img src="https://img.shields.io/badge/Chill_XP-245EDB?style=for-the-badge" alt="Chill XP">
-<a href="https://github.com/devchill119"><img src="https://img.shields.io/badge/%40devchill119-0B77D5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @devchill119"></a>
+## Program Monitor
 
-<br>
+<div align="center">
 
-## Start menu
+<samp>CHILL_DEV &nbsp; / &nbsp; INTRO SEQUENCE</samp>
 
-<details>
-<summary><b>start ▸ Khám phá desktop của Chill</b></summary>
+### Một ý tưởng nhỏ.<br>Nhiều lần tốt hơn.
 
-- [My Computer — giới thiệu](#my-computer)
-- [My Skills — công nghệ](#my-skills)
-- [Accessories — công cụ phát triển](#accessories)
-- [Command Prompt — vài dòng về mình](#command-prompt)
-- [My Pictures — góc mèo cute](#my-pictures)
-- [Internet — GitHub của Chill](https://github.com/devchill119)
-
-</details>
+Mình là **Chill** — thích biến những ý tưởng thành công cụ hữu ích.<br>
+Từ tự động hóa, xử lý dữ liệu đến backend API và trải nghiệm web.
 
 <br>
 
-## My Computer
+<img src="https://media.giphy.com/media/IaBSXUS9SIde8/giphy.gif" width="300" alt="Preview clip: GIF mèo Pusheen cute">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0054E3,50:2388FF,100:0054E3&height=45&text=System%20Properties%20-%20Chill&fontSize=22&fontColor=FFFFFF&fontFamily=Tahoma&fontAlign=5&fontAlignY=68" alt="Thanh tiêu đề cửa sổ System Properties — Chill">
+<br>
 
-<p><code>General</code> &nbsp; <code>Computer Name</code> &nbsp; <code>Interests</code></p>
+<samp>00:00:00:00 &nbsp; | &nbsp; PREVIEW: CAT_LOOP.GIF &nbsp; | &nbsp; LOOP</samp>
+
+</div>
+
+<br>
 
 <table width="100%">
 <tr>
-<td width="27%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/My%20Computer.png" width="80" height="80" alt="Máy tính Windows XP"><br><b>Chill XP</b><br><sub>Developer profile</sub></td>
-<td width="73%" valign="top">
-<h3>Xin chào, mình là Chill.</h3>
-<p>Mình thích khám phá công nghệ và biến những ý tưởng nhỏ thành công cụ hữu ích — từ script tự động hóa, xử lý dữ liệu đến API và trải nghiệm web.</p>
-<p><b>Registered to:</b> @devchill119<br>
-<b>Tech focus:</b> Python, Node.js, Go, JavaScript<br>
-<b>Mindset:</b> Keep learning. Keep building.</p>
-</td>
+<td width="50%" valign="top"><samp>PROJECT INFO</samp><br><br><b>Creator</b> &nbsp; Chill<br><b>Handle</b> &nbsp; @devchill119<br><b>Focus</b> &nbsp; Development & developer tools</td>
+<td width="50%" valign="top"><samp>CREATIVE DIRECTION</samp><br><br>Hiểu bài toán.<br>Viết code dễ đọc.<br>Kiểm tra rồi cải tiến.<br><i>Small ideas. Useful tools.</i></td>
 </tr>
 </table>
 
 <br>
 
-## My Skills
+## Skill Timeline
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0054E3,50:2388FF,100:0054E3&height=45&text=My%20Documents%20-%20Developer%20Skills&fontSize=21&fontColor=FFFFFF&fontFamily=Tahoma&fontAlign=5&fontAlignY=68" alt="Thanh tiêu đề My Documents — Developer Skills">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=20242A&height=48&text=SEQUENCE%20%2F%20DEVELOPER%20SKILLS&fontSize=22&fontColor=EA8D42&fontFamily=monospace&fontAlign=5&fontAlignY=66" alt="Thanh tiêu đề sequence / developer skills kiểu timeline dựng phim">
 
-<p><code>File</code> &nbsp; <code>Edit</code> &nbsp; <code>View</code> &nbsp; <code>Favorites</code> &nbsp; <code>Tools</code> &nbsp; <code>Help</code></p>
-<p><b>Address:</b> <code>C:\Chill\My Documents\Skills</code></p>
+<p><samp>TOOLS: SELECT &nbsp; · &nbsp; CUT &nbsp; · &nbsp; REFINE &nbsp; · &nbsp; BUILD</samp></p>
 
 <table width="100%">
+<tr><th align="left">TRACK</th><th align="left">CLIP</th><th align="left">FOCUS</th></tr>
 <tr>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/New%20Folder.png" width="40" height="40" alt="Thư mục Python">
-<h3>Python</h3>
-<p>Tự động hóa công việc, xử lý dữ liệu và viết tiện ích dòng lệnh.</p>
-<p><code>Automation</code> · <code>CLI</code><br><code>CSV / JSON</code> · <code>Scripting</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/New%20Folder.png" width="40" height="40" alt="Thư mục Node.js">
-<h3>Node.js</h3>
-<p>Khám phá backend, kết nối dữ liệu và các dịch vụ HTTP.</p>
-<p><code>REST API</code> · <code>HTTP</code><br><code>JSON</code> · <code>Developer tools</code></p>
-</td>
+<td><samp>V4</samp></td>
+<td><img src="https://img.shields.io/badge/PYTHON_%2F_AUTOMATION-397A8D?style=for-the-badge&logo=python&logoColor=white" alt="Clip Python / Automation"></td>
+<td>Script · CLI · CSV / JSON</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/New%20Folder.png" width="40" height="40" alt="Thư mục Golang">
-<h3>Golang</h3>
-<p>Tìm hiểu concurrency, công cụ mạng và chương trình terminal.</p>
-<p><code>Goroutines</code> · <code>Networking</code><br><code>net/http</code> · <code>CLI</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/holylance98/WinXpIcons/main/New%20Folder.png" width="40" height="40" alt="Thư mục JavaScript">
-<h3>JavaScript</h3>
-<p>Thêm tương tác và cá tính cho các trải nghiệm trên trình duyệt.</p>
-<p><code>DOM</code> · <code>ES Modules</code><br><code>Web APIs</code> · <code>Frontend</code></p>
-</td>
+<td><samp>V3</samp></td>
+<td><img src="https://img.shields.io/badge/NODE.JS_%2F_BACKEND-5A8150?style=for-the-badge&logo=node.js&logoColor=white" alt="Clip Node.js / Backend"></td>
+<td>HTTP · REST API · JSON</td>
+</tr>
+<tr>
+<td><samp>V2</samp></td>
+<td><img src="https://img.shields.io/badge/GOLANG_%2F_NETWORK-5E69A0?style=for-the-badge&logo=go&logoColor=white" alt="Clip Golang / Network"></td>
+<td>Goroutines · net/http · CLI</td>
+</tr>
+<tr>
+<td><samp>V1</samp></td>
+<td><img src="https://img.shields.io/badge/JAVASCRIPT_%2F_WEB-A77944?style=for-the-badge&logo=javascript&logoColor=white" alt="Clip JavaScript / Web"></td>
+<td>DOM · ES Modules · Web APIs</td>
 </tr>
 </table>
-
-<br>
-
-## Accessories
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0054E3,50:2388FF,100:0054E3&height=45&text=Accessories%20-%20Developer%20Toolbox&fontSize=22&fontColor=FFFFFF&fontFamily=Tahoma&fontAlign=5&fontAlignY=68" alt="Thanh tiêu đề Accessories — Developer Toolbox">
-
-| Nhóm công cụ | Trên bàn làm việc |
-| :--- | :--- |
-| Quản lý mã nguồn | **Git · GitHub** |
-| Soạn thảo & môi trường | **VS Code · Linux · Bash** |
-| Đóng gói & giao tiếp | **Docker · HTTP / REST · JSON** |
-
-> **Chill XP tip:** Hiểu bài toán, chia nhỏ logic, viết cho dễ đọc và kiểm tra trước khi cải tiến.
-
-<br>
-
-## Command Prompt
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0054E3,50:2388FF,100:0054E3&height=45&text=Command%20Prompt%20-%20about-chill.txt&fontSize=22&fontColor=FFFFFF&fontFamily=Tahoma&fontAlign=5&fontAlignY=68" alt="Thanh tiêu đề Command Prompt — about-chill.txt">
 
 ```text
-C:\Chill> whoami
-devchill119
-
-C:\Chill> type interests.txt
-Automation | Backend APIs | Developer Tools | Web
-
-C:\Chill> type workflow.txt
-Understand -> Build -> Test -> Improve
-
-C:\Chill> echo Keep learning. Keep building.
-Keep learning. Keep building.
+         IN                  REFINE                 OUT
+         |---------------------|---------------------|
+IDEA     [ understand the problem ]
+CODE              [ build something useful ]
+CHECK                         [ test & improve ]
 ```
 
 <br>
 
-## My Pictures
+## Media Bin
 
-<details>
-<summary><b>📁 Mở cat.gif — mèo nhỏ trên desktop</b></summary>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<samp>BIN / SOURCE CONTROL</samp>
+<h3>Git & GitHub</h3>
+<p>Quản lý thay đổi, giữ lịch sử và phát triển từng commit.</p>
+</td>
+<td width="50%" valign="top">
+<samp>BIN / WORKSPACE</samp>
+<h3>VS Code · Linux · Bash</h3>
+<p>Soạn thảo mã, làm việc với terminal và tự động hóa thao tác.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<samp>BIN / ENVIRONMENT</samp>
+<h3>Docker</h3>
+<p>Khám phá cách đóng gói ứng dụng và môi trường chạy.</p>
+</td>
+<td width="50%" valign="top">
+<samp>BIN / DATA & SERVICES</samp>
+<h3>HTTP · REST · JSON</h3>
+<p>Kết nối dữ liệu và tạo các giao diện giao tiếp rõ ràng.</p>
+</td>
+</tr>
+</table>
+
+<br>
+
+## Project Notes
+
+```javascript
+const sequence = {
+  creator: "Chill",
+  handle: "@devchill119",
+  languages: ["Python", "JavaScript", "Go"],
+  runtime: "Node.js",
+  interests: ["Automation", "Backend APIs", "Developer Tools", "Web"],
+  process: ["Understand", "Build", "Test", "Improve"],
+};
+
+// A good cut is a clear decision.
+// A good tool starts with a useful idea.
+```
+
+---
 
 <div align="center">
-<br>
-<img src="https://media.giphy.com/media/IaBSXUS9SIde8/giphy.gif" width="240" alt="GIF mèo Pusheen cute">
-<p><i>Một chút nghỉ ngơi giữa hai lần commit.</i></p>
-</div>
 
-</details>
+<samp>END OF SEQUENCE &nbsp; / &nbsp; ALWAYS ANOTHER IDEA</samp>
 
-<br>
+### Keep the curiosity. Refine the cut.
 
-<div align="center">
+[![Open GitHub](https://img.shields.io/badge/OPEN_THE_PROJECT-EA8D42?style=for-the-badge&logo=github&logoColor=141619)](https://github.com/devchill119)
 
-**Your curiosity has been successfully installed.**
-
-[![Open GitHub](https://img.shields.io/badge/Open_GitHub-245EDB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devchill119)
-
-<sub>Chill XP · Personal developer profile · @devchill119</sub>
+<sub>Chill · A developer profile, presented as an editing workspace.</sub>
 
 </div>
 
 <details>
-<summary>Display properties — nguồn hình ảnh</summary>
+<summary>Credits</summary>
 
-Đây là README lấy cảm hứng từ giao diện Windows XP. Icon Windows XP thuộc Microsoft, được tham khảo từ [WinXpIcons](https://github.com/holylance98/WinXpIcons). Ảnh nền Bliss được tham khảo từ [Luna XP theme](https://github.com/kyryl-bogach/omarchy-luna-xp-theme). Thanh tiêu đề: [Capsule Render](https://github.com/kyechan99/capsule-render) · Nhãn: [Shields.io](https://shields.io) · GIF mèo: [Pusheen / GIPHY](https://giphy.com/gifs/cat-kawaii-kitty-IaBSXUS9SIde8).
+Title panels: [Capsule Render](https://github.com/kyechan99/capsule-render) · Typing animation: [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) · Labels: [Shields.io](https://shields.io) · Cat preview: [Pusheen / GIPHY](https://giphy.com/gifs/cat-kawaii-kitty-IaBSXUS9SIde8).
 
 </details>
