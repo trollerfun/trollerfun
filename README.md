@@ -20,7 +20,7 @@
 &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/docker-icon.svg" width="82" height="82" alt="Docker — icon chuyển động">
 &nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/qkrdmstlr3/techstack-generator/master/static/github-icon.svg" width="82" height="82" alt="GitHub — icon chuyển động">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="82" height="82" alt="GitHub — icon sáng trên nền tối">
 
 </div>
 
@@ -74,7 +74,7 @@ từ script tự động hóa, xử lý dữ liệu đến backend API và trả
 <p><code>Python</code> <code>CLI</code><br><code>CSV / JSON</code> <code>Scripting</code></p>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="64" height="78" alt="Node.js">
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="78" height="78" alt="Node.js">
 <h3>🟢 BACKEND SPACE</h3>
 <p>Kết nối dữ liệu, dịch vụ và những ý tưởng.</p>
 <p><code>Node.js</code> <code>HTTP</code><br><code>REST API</code> <code>JSON</code></p>
@@ -82,7 +82,7 @@ từ script tự động hóa, xử lý dữ liệu đến backend API và trả
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="https://skillicons.dev/icons?i=go&theme=dark" width="64" height="78" alt="Golang">
+<img src="https://skillicons.dev/icons?i=go&theme=dark" width="78" height="78" alt="Golang">
 <h3>🐹 CONCURRENT WORLD</h3>
 <p>Khám phá concurrency và các công cụ mạng.</p>
 <p><code>Golang</code> <code>Goroutines</code><br><code>Networking</code> <code>CLI</code></p>
